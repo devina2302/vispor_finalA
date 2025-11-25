@@ -1,0 +1,48 @@
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\vispro final fix.exe.config
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\vispro final fix.exe
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\vispro final fix.pdb
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\Guna.UI2.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro final fix.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro_final_fix.frmMenu.resources
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro_final_fix.Properties.Resources.resources
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro final fix.csproj.GenerateResource.cache
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro final fix.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro f.A5AD8E34.Up2Date
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro final fix.exe
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro final fix.pdb
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro final fix.exe.config
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\Google.Protobuf.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\MySql.Data.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Buffers.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.IO.Pipelines.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Memory.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\ZstdSharp.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\Google.Protobuf.pdb
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\Google.Protobuf.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\MySql.Data.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Buffers.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.IO.Pipelines.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Memory.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\vispro_final_fix.frmLogin.resources
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\visprofix.FrmBuatAkun.resources
+C:\Users\USER\Desktop\vispro fix\visprofix\vispro final fix\obj\Debug\SmartFinance.frmSemuaTransaksi.resources

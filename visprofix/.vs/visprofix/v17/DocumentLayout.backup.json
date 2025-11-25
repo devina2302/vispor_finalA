@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|c:\\users\\user\\desktop\\vispro fix\\visprofix\\vispro final fix\\frmsemuatransaksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmsemuatransaksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmsemuatransaksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmsemuatransaksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmbuatakun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmbuatakun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmsemuatransaksi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmsemuatransaksi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmbuatakun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmbuatakun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmbuatakun.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3125BEBB-D84E-4E39-86A4-CDB4E4DC4B7B}|vispro final fix\\vispro final fix.csproj|solutionrelative:vispro final fix\\frmbuatakun.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMenu.Designer.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMenu.Designer.cs",
+              "RelativeToolTip": "vispro final fix\\frmMenu.Designer.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAAHoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T12:43:46.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\Program.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\Program.cs",
+              "RelativeToolTip": "vispro final fix\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:38:34.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMenu.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMenu.cs",
+              "RelativeToolTip": "vispro final fix\\frmMenu.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:16:54.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmSemuaTransaksi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmSemuaTransaksi.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmSemuaTransaksi.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmSemuaTransaksi.cs [Design]",
+              "RelativeToolTip": "vispro final fix\\frmSemuaTransaksi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:29:53.872Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmSemuaTransaksi.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmSemuaTransaksi.Designer.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmSemuaTransaksi.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmSemuaTransaksi.Designer.cs",
+              "RelativeToolTip": "vispro final fix\\frmSemuaTransaksi.Designer.cs",
+              "ViewState": "AgIAAFcBAAAAAAAAAAAhwGMBAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T10:40:50.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmSemuaTransaksi.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmSemuaTransaksi.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmSemuaTransaksi.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmSemuaTransaksi.cs",
+              "RelativeToolTip": "vispro final fix\\frmSemuaTransaksi.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:38:04.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmBuatAkun.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\FrmBuatAkun.Designer.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\FrmBuatAkun.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\FrmBuatAkun.Designer.cs",
+              "RelativeToolTip": "vispro final fix\\FrmBuatAkun.Designer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAewE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:20:49.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmBuatAkun.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\FrmBuatAkun.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\FrmBuatAkun.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\FrmBuatAkun.cs",
+              "RelativeToolTip": "vispro final fix\\FrmBuatAkun.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:57:10.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmBuatAkun.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\FrmBuatAkun.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\FrmBuatAkun.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\FrmBuatAkun.cs [Design]",
+              "RelativeToolTip": "vispro final fix\\FrmBuatAkun.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:56:38.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMain.Designer.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmMain.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMain.Designer.cs",
+              "RelativeToolTip": "vispro final fix\\frmMain.Designer.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAALEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:41:38.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMain.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMain.cs",
+              "RelativeToolTip": "vispro final fix\\frmMain.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:17:34.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMain.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMain.cs [Design]",
+              "RelativeToolTip": "vispro final fix\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:55:01.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMenu.cs",
+              "RelativeDocumentMoniker": "vispro final fix\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\vispro fix\\visprofix\\vispro final fix\\frmMenu.cs [Design]",
+              "RelativeToolTip": "vispro final fix\\frmMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:04:26.743Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
